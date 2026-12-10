@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-m", "pairdeck_verify", "prepare", "verify_workdir/instrument", "verify_workdir/reference"],
+    ["python3", "-m", "pairdeck_verify", "run", "verify_workdir/instrument", "verify_workdir/reference"]
+  ],
+  "verify": ["python3", "-m", "pairdeck_verify", "run", "verify_workdir/instrument", "verify_workdir/reference"],
+  "demo": ["python3", "-m", "pairdeck_demo"]
+}
